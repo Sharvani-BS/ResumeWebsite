@@ -1,0 +1,169 @@
+
+/* GLOBAL SETTINGS */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fb;
+    color: #263247;
+    line-height: 1.7;
+}
+
+/* MAIN PAGE HEADING */
+h1 {
+    background: linear-gradient(135deg, #101d3a, #244b87);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin: 0;
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+nav {
+    background: white;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+nav a {
+    color: #243b63;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #3978e8;
+}
+
+/* SECTION HEADINGS */
+h2 {
+    color: #183568;
+    font-size: 23px;
+    text-align: left;
+    max-width: 850px;
+    margin: 35px auto 15px;
+    padding: 0 0 8px;
+    border-bottom: 2px solid #3978e8;
+}
+
+/* SUBHEADINGS */
+h3 {
+    color: #2856a0;
+    max-width: 850px;
+    margin: 20px auto 5px;
+    font-size: 18px;
+}
+
+/* PARAGRAPHS */
+p {
+    max-width: 850px;
+    margin: 8px auto;
+    padding: 0;
+    color: #566176;
+    font-size: 15px;
+}
+
+/* LISTS */
+ul {
+    max-width: 850px;
+    margin: 12px auto 25px;
+    padding: 20px 45px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+li {
+    padding: 4px;
+}
+
+/* DIVIDERS */
+hr {
+    display: none;
+}
+
+/* LINKS */
+p a {
+    color: #2865c7;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 13px;
+    }
+
+    h2, h3 {
+        margin-left: 18px;
+        margin-right: 18px;
+    }
+
+    p {
+        margin-left: 18px;
+        margin-right: 18px;
+    }
+
+    ul {
+        margin: 12px 18px;
+        padding: 18px 35px;
+    }
+}
+
+/* DARK MODE */
+
+.dark-mode {
+    background-color: #111827;
+    color: white;
+}
+
+.dark-mode p {
+    color: #d1d5db;
+}
+
+.dark-mode h2,
+.dark-mode h3 {
+    color: #93c5fd;
+}
+
+.dark-mode nav {
+    background-color: #1f2937;
+}
+
+.dark-mode nav a {
+    color: white;
+}
+
+.dark-mode .resume-container,
+.dark-mode .bio-container,
+.dark-mode ul,
+.dark-mode .project,
+.dark-mode .skill-item,
+.dark-mode .achievement {
+    background-color: #1f2937;
+    color: white;
+}
+
+.dark-mode .bio-table td {
+    color: #e5e7eb;
+    border-color: #374151;
+}
